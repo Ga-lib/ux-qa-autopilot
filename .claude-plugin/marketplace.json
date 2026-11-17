@@ -1,0 +1,30 @@
+{
+  "name": "ga-lib-skills",
+  "owner": {
+    "name": "Wakib",
+    "url": "https://github.com/Ga-lib"
+  },
+  "metadata": {
+    "description": "Skills by Ga-lib for Claude Code and Claude",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ux-qa-autopilot",
+      "source": "./",
+      "description": "Autonomous usability, UI/UX and bug testing for web apps: explores like real users, finds issues, fixes them and re-tests.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Wakib",
+        "url": "https://github.com/Ga-lib"
+      },
+      "homepage": "https://github.com/Ga-lib/ux-qa-autopilot",
+      "repository": "https://github.com/Ga-lib/ux-qa-autopilot",
+      "license": "MIT",
+      "keywords": ["qa", "ux", "usability", "accessibility", "testing", "playwright", "bugs"],
+      "category": "testing",
+      "strict": false,
+      "skills": ["./skills/ux-qa-autopilot"]
+    }
+  ]
+}

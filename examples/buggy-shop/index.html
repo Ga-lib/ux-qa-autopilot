@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ShopLite</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><a href="/">ShopLite</a> <a href="about.html">About</a> <a href="pricing.html">Pricing</a>
+<button class="icon-btn" onclick="toggleCart()"><span class="ico"></span></button></header>
+<div class="hero">
+  <h1>Buy things faster</h1>
+  <p class="muted">Free delivery on orders over 500 taka. Price today: <span id="price"></span></p>
+  <img src="img/hero.png">
+  <button id="learn">Learn more</button>
+  <button id="deal" onclick="showDeal()">Today's deal</button>
+  <button onclick="alert('Subscribed!')">Subscribe</button>
+</div>
+<h3>Sign up</h3>
+<form id="signup">
+  <input id="email" type="text" placeholder="Email">
+  <input id="password" name="password" type="text" placeholder="Password">
+  <button>Create account</button>
+</form>
+<script src="app.js"></script>
+</body></html>
