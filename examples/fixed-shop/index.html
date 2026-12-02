@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ShopLite</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top">
+  <nav aria-label="Main"><a href="/">ShopLite</a> <a href="about.html">About</a> <a href="pricing.html">Pricing</a></nav>
+  <button class="icon-btn" type="button" aria-label="Open cart" aria-pressed="false" onclick="toggleCart(this)"><span class="ico" aria-hidden="true">🛒</span></button>
+</header>
+<main>
+<div class="hero">
+  <h1>Buy things faster</h1>
+  <p class="muted">Free delivery on orders over 500 taka. Price today: <span id="price">350 taka</span></p>
+  <img src="img/hero.svg" alt="A delivery box on its way" width="320" height="160">
+  <div class="actions">
+    <a class="button" href="about.html">Learn more</a>
+    <button id="deal" type="button" onclick="showDeal()">Today's deal</button>
+    <button id="subscribe" type="button" onclick="subscribe()">Subscribe</button>
+  </div>
+  <p id="message" role="status" aria-live="polite"></p>
+</div>
+<h2>Sign up</h2>
+<form id="signup" novalidate>
+  <label for="email">Email</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+  <label for="password">Password</label>
+  <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+  <p id="form-error" class="error" role="alert" hidden></p>
+  <button type="submit">Create account</button>
+</form>
+</main>
+<script src="app.js"></script>
+</body></html>

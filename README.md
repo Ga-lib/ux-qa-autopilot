@@ -1,5 +1,7 @@
 # UX QA Autopilot
 
+![CI](https://github.com/Ga-lib/ux-qa-autopilot/actions/workflows/ci.yml/badge.svg)
+
 A skill for **Claude Code** and **Claude** that tests your web app the way real users and a QA team would — then fixes what it finds.
 
 You don't need to recruit testers or ask users what's wrong. Point Claude at your app and it will:
@@ -26,6 +28,8 @@ On the included demo app (`examples/buggy-shop`):
 Before: 35 unique issues (critical 2, major 18, minor 14, trivial 1)
 After:   0 issues — signup flow FAIL → PASS
 ```
+
+The fixed version is in `examples/fixed-shop`, so you can reproduce both runs yourself (see [its README](examples/fixed-shop/README.md)). The tests check this on every push.
 
 ## Install
 
@@ -96,6 +100,18 @@ You can also run the scripts yourself without Claude:
 python skills/ux-qa-autopilot/scripts/explore.py http://localhost:3000 --out qa/run-1
 cat qa/run-1/summary.md
 ```
+
+## Development
+
+The tests run the real scripts against the two demo shops in a real browser:
+
+```bash
+pip install -r requirements-dev.txt
+python -m playwright install chromium
+pytest
+```
+
+They check that the explorer finds every planted problem in `buggy-shop`, reports nothing on `fixed-shop`, that the signup flow fails before and passes after, that `compare_runs.py` reports fixes and regressions correctly, and that the skill and plugin files are valid. GitHub Actions runs them on every push.
 
 ## Safety
 

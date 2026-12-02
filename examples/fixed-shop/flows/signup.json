@@ -1,0 +1,13 @@
+{
+  "name": "New visitor signs up on phone",
+  "persona": "First-time visitor on a phone",
+  "base_url": "http://localhost:8001",
+  "viewport": "mobile",
+  "steps": [
+    {"action": "goto", "url": "/"},
+    {"action": "fill", "selector": "role=textbox[name=\"Email\"]", "value": "test@example.com"},
+    {"action": "fill", "selector": "#password", "value": "secret1234"},
+    {"action": "click", "selector": "text=Create account"},
+    {"action": "expect_text", "text": "Welcome"}
+  ]
+}
